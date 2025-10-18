@@ -1,0 +1,241 @@
+/* Import Google Fonts (Poppins) */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Color & Font Variables */
+:root {
+    --brand-teal: #0d4a50;
+    --brand-pink: #d81b60;
+    --brand-dark: #212529;
+    --brand-light: #f8f9fa;
+    --font-primary: 'Poppins', sans-serif;
+}
+
+/* Base & Typography */
+body {
+    font-family: var(--font-primary);
+    position: relative;
+    background-color: #fff;
+    scroll-behavior: smooth;
+}
+.py-6 {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+}
+.section-title {
+    font-weight: 700;
+    color: var(--brand-dark);
+}
+.lead {
+    font-weight: 400;
+}
+
+/* Navigation Bar */
+.navbar {
+    transition: background-color 0.3s, box-shadow 0.3s;
+    padding: 1rem 0;
+}
+.navbar.scrolled {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.5rem;
+    color: var(--brand-dark) !important;
+}
+.logo-nav {
+    height: 35px;
+    margin-right: 10px;
+}
+.nav-link {
+    font-weight: 600;
+    color: var(--brand-dark) !important;
+    transition: color 0.3s;
+    padding: 0.5rem 1rem;
+}
+.nav-link:hover, .nav-link.active {
+    color: var(--brand-pink) !important;
+}
+.navbar:not(.scrolled) .nav-link { color: white !important; }
+.navbar:not(.scrolled) .navbar-brand { color: white !important; }
+.navbar:not(.scrolled) .nav-link.btn-primary { 
+    background-color: var(--brand-pink);
+    border-color: var(--brand-pink);
+    color: white !important;
+}
+.navbar:not(.scrolled) .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%28255, 255, 255, 1%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--brand-pink);
+    border-color: var(--brand-pink);
+    padding: 10px 25px;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+.btn-primary:hover {
+    background-color: #b4104c;
+    border-color: #b4104c;
+    transform: translateY(-2px);
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    background: url('https://images.unsplash.com/photo-1616046229478-9901c5536a45?q=80&w=1920&auto=format&fit=crop') no-repeat center center/cover;
+    position: relative;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+.hero-title {
+    font-weight: 700;
+}
+.hero-tagline {
+    font-size: 1.25rem;
+}
+
+/* Service Cards */
+.service-card {
+    height: 450px;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    color: white;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    transition: transform 0.4s ease;
+}
+.service-card:hover {
+    transform: scale(1.05);
+}
+.service-card .card-body {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    background: linear-gradient(to top, rgba(0,0,0,0.8), transparent);
+    padding: 2rem;
+}
+.service-card .card-title {
+    font-weight: 600;
+    font-size: 1.75rem;
+}
+
+/* Feature Box (Why Us) */
+.feature-box {
+    padding: 2rem;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    height: 100%;
+}
+.feature-icon {
+    font-size: 3rem;
+    color: var(--brand-pink);
+    margin-bottom: 1.5rem;
+}
+.feature-title {
+    font-weight: 600;
+    color: var(--brand-dark);
+}
+
+/* Gallery Carousel */
+#inspirationCarousel .carousel-item img {
+    height: 600px; /* You can adjust this height */
+    object-fit: cover;
+    border-radius: 10px;
+}
+#inspirationCarousel .carousel-caption {
+    background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding-bottom: 2rem;
+}
+
+/* Testimonials Carousel (NEW) */
+.testimonial-card {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    text-align: center;
+}
+.testimonial-text {
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.6;
+    font-style: italic;
+    color: #555;
+    margin-bottom: 1.5rem;
+}
+.testimonial-author {
+    font-weight: 600;
+    color: var(--brand-teal);
+}
+#testimonialCarousel .carousel-control-prev-icon,
+#testimonialCarousel .carousel-control-next-icon {
+    background-color: var(--brand-dark);
+    border-radius: 50%;
+}
+
+/* FAQ Accordion (NEW) */
+.accordion-item {
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.accordion-button {
+    font-weight: 600;
+    color: var(--brand-dark);
+    border-radius: 5px;
+}
+.accordion-button:not(.collapsed) {
+    background-color: var(--brand-teal);
+    color: white;
+}
+.accordion-button:focus {
+    box-shadow: 0 0 0 0.25rem rgba(13, 74, 80, 0.25);
+}
+.accordion-button:not(.collapsed)::after {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='%23ffffff'%3e%3cpath fill-rule='evenodd' d='M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708z'/%3e%3c/svg%3e");
+}
+
+/* Contact Form */
+.form-control {
+    padding: 0.75rem 1rem;
+}
+.form-control:focus {
+    border-color: var(--brand-teal);
+    box-shadow: 0 0 0 0.25rem rgba(13, 74, 80, 0.25);
+}
+
+/* Footer */
+.footer {
+    background-color: var(--brand-dark);
+}
+.footer-link {
+    text-decoration: none;
+    color: rgba(255,255,255,0.7);
+    transition: color 0.3s;
+}
+.footer-link:hover {
+    color: white;
+}
