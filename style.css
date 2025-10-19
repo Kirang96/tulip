@@ -44,16 +44,19 @@ body {
     color: var(--brand-dark) !important;
 }
 .logo-nav {
-    height: 35px;
+    height: 50px;
     margin-right: 10px;
 }
-.nav-link {
+/* MODIFIED: Excluded .btn-primary */
+.nav-link:not(.btn-primary) {
     font-weight: 600;
     color: var(--brand-dark) !important;
     transition: color 0.3s;
     padding: 0.5rem 1rem;
 }
-.nav-link:hover, .nav-link.active {
+/* MODIFIED: Excluded .btn-primary */
+.nav-link:not(.btn-primary):hover, 
+.nav-link:not(.btn-primary).active {
     color: var(--brand-pink) !important;
 }
 .navbar:not(.scrolled) .nav-link { color: white !important; }
@@ -71,6 +74,7 @@ body {
 .btn-primary {
     background-color: var(--brand-pink);
     border-color: var(--brand-pink);
+    color: white; /* ADDED: Explicitly set text color */
     padding: 10px 25px;
     font-weight: 600;
     border-radius: 50px;
@@ -79,7 +83,14 @@ body {
 .btn-primary:hover {
     background-color: #b4104c;
     border-color: #b4104c;
+    color: white; /* ADDED: Explicitly set text color */
     transform: translateY(-2px);
+}
+/* ADDED: Override Bootstrap's blue 'active' state for the button */
+.btn-primary.active, .btn-primary:active {
+    background-color: var(--brand-pink) !important;
+    border-color: var(--brand-pink) !important;
+    color: white !important;
 }
 
 /* Hero Section */
